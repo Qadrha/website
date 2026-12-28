@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قدرها للشركات</title>
+<meta name="description" content="تابع استدعاءات سيارات شركتك وانتهاء استماراتها وتكاليف صيانتها في مكان واحد. فحص أول ٥ سيارات مجاناً.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://qadrha.com/business/">
+<meta property="og:title" content="قدرها للشركات">
+<meta property="og:description" content="استدعاءات، استمارات، وتكاليف صيانة سيارات شركتك في مكان واحد. فحص أول ٥ سيارات مجاناً.">
+<link rel="icon" href="/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#070A16;--panel:#0D1626;--line:rgba(196,220,240,.16);--ink:#F4F7FB;--soft:#A9BDD0;--cyan:#00B4DC;--bright:#4FD6F4;--red:#FF8A8A;--amber:#F2BE62}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 'IBM Plex Sans Arabic','IBM Plex Sans',sans-serif;overflow-x:clip}
+html[lang=en] body{font-family:'IBM Plex Sans','IBM Plex Sans Arabic',sans-serif;line-height:1.6}
+a{color:var(--bright)}
+.w{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
+header .w{display:flex;align-items:center;gap:12px;padding-block:16px}
+header a{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:20px;margin-inline-end:auto}
+header a.in{white-space:nowrap;margin:0;font-size:15px;font-weight:600;color:var(--bright);min-height:44px}
+button,.btn{font:inherit;cursor:pointer}
+#lang{min-height:44px;padding:0 16px;background:none;color:var(--ink);border:1px solid var(--line);border-radius:99px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border:0;border-radius:99px;background:var(--cyan);color:#04121C;font-weight:700;text-decoration:none}
+.btn.alt{background:none;color:var(--ink);border:1px solid var(--line)}
+:focus-visible{outline:3px solid var(--bright);outline-offset:2px}
+.hero{padding-block:clamp(28px,5vw,60px) 26px;background:radial-gradient(ellipse 80% 90% at 50% -20%,rgba(0,140,176,.32),transparent 70%)}
+h1{font-size:clamp(32px,5.4vw,52px);line-height:1.2;margin:0 0 14px;max-width:18ch;text-wrap:balance}
+h2{font-size:clamp(25px,3.4vw,34px);line-height:1.3;margin:0 0 10px;text-wrap:balance}
+p{margin:0 0 14px;max-width:62ch}
+.lead{font-size:18px;color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+#for{display:inline-block;color:var(--bright);font-weight:600;margin-bottom:10px}
+section{padding-block:clamp(30px,5vw,60px)}
+.demo{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(14px,2.4vw,26px)}
+.top{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.top b{font-size:19px}.note{color:var(--soft);font-size:14px;margin:0}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.tiles button{display:flex;flex-direction:column;justify-content:flex-start;text-align:start;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;padding:12px 14px;color:var(--ink)}
+.tiles button[aria-pressed=true]{border-color:var(--bright);background:rgba(0,180,220,.14)}
+.tiles strong{display:block;font-size:27px;line-height:1.25;font-variant-numeric:tabular-nums}
+.tiles span{font-size:14px;color:var(--soft)}
+.r{color:var(--red)}.a{color:var(--amber)}
+.car{display:grid;grid-template-columns:1.5fr 1.2fr 1.5fr .8fr;gap:4px 14px;align-items:center;width:100%;text-align:start;background:none;border:0;border-top:1px solid var(--line);color:var(--ink);padding:12px 6px;font-size:15px}
+.car:hover{background:rgba(255,255,255,.03)}
+.car small{display:block;color:var(--soft);font-size:13px}
+.car>span:last-child{text-align:end;font-variant-numeric:tabular-nums}
+.more{background:rgba(0,180,220,.08);border-radius:12px;padding:12px 14px;margin:0 0 10px;font-size:15px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:22px}
+.three h3{font-size:19px;margin:0 0 4px}.three p{color:var(--soft);margin:0}
+.res{display:grid;grid-template-columns:1fr 1.15fr;gap:36px;align-items:center}.sheet{background:#F4F7FB;color:#0B1730;border-radius:16px;padding:clamp(16px,2.4vw,24px)}.sheet .note{color:#4A5B70}.line{display:grid;grid-template-columns:1fr 1.4fr;gap:4px 14px;border-top:1px solid #D3DDE8;padding:10px 0;font-size:15px}.line small{display:block;color:#4A5B70;font-size:13px}.line .bad{color:#B3261E;font-weight:600}.line .good{color:#17693C;font-weight:600}
+.src{background:var(--panel)}
+.offer{background:#0A3A4C}
+.offer .w{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.price{font-size:clamp(40px,7vw,64px);font-weight:700;line-height:1.1}
+ul{margin:0;padding-inline-start:20px}li{margin-bottom:8px}
+.ask{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+form{display:grid;gap:12px}
+label{display:grid;gap:4px;font-size:14px;color:var(--soft)}
+input{font:inherit;font-size:16px;min-height:48px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--ink)}
+.hp{position:absolute;opacity:0;height:0;width:0;pointer-events:none}
+#msg{margin:0;min-height:1.6em}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;padding-block:22px}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 22px}
+@media(max-width:760px){.tiles{grid-template-columns:1fr 1fr}.tiles strong{font-size:22px;white-space:nowrap}.three,.offer .w,.ask,.res{grid-template-columns:minmax(0,1fr)}.car{grid-template-columns:1fr 1fr}.car>span:last-child{text-align:start}.row .btn{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <a href="/"><svg width="30" height="30" viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M84 50A34 34 0 1 0 67 79" stroke="#C4DCF0" stroke-width="8" stroke-linecap="round"/><path d="M67 79L79 90" stroke="#00C8F0" stroke-width="8" stroke-linecap="round"/><circle cx="79" cy="90" r="4" fill="#00C8F0"/></svg><span data-t="brand">قدرها للشركات</span></a>
+  <a class="in" href="https://api.qadrha.com/business/" data-t="login">دخول العملاء</a>
+  <button id="lang" type="button">EN</button>
+</div></header>
+
+<main>
+<div class="hero"><div class="w">
+  <span id="for" hidden></span>
+  <h1 data-t="h1">اعرف وضع كل سيارة في شركتك.</h1>
+  <p class="lead" data-t="lead">الاستدعاءات، انتهاء الاستمارات، وتكاليف الصيانة في مكان واحد. بدون أجهزة تتبع ولا تركيب.</p>
+  <div class="row">
+    <a class="btn wa" target="_blank" rel="noopener" data-t="cta">اطلب فحص ٥ سيارات مجاناً</a>
+    <a class="btn alt" href="#demo" data-t="see">جرّب المثال</a>
+  </div>
+</div></div>
+
+<div class="w" id="demo">
+  <div class="demo">
+    <div class="top"><b data-t="dt">سيارات الشركة</b><p class="note" data-t="dn">مثال مبسّط من لوحة الشركات، ببيانات تجريبية. اضغط أي رقم أو سيارة.</p></div>
+    <div class="tiles" id="tiles"></div>
+    <div id="cars"></div>
+  </div>
+</div>
+
+<section><div class="w res">
+  <div>
+    <h2 data-t="rh">هذا اللي يوصلكم بعد الفحص المجاني</h2>
+    <p class="lead" data-t="rb">نتيجة واضحة لكل سيارة: هل عليها استدعاء، وش الخلل، وش المطلوب منكم. ترسلون اسم كل سيارة ورقم هيكلها فقط.</p>
+  </div>
+  <div class="sheet"><div class="top"><b data-t="rt">نتيجة فحص ٥ سيارات</b><p class="note" data-t="rn">مثال ببيانات تجريبية</p></div><div id="result"></div></div>
+</div></section>
+
+<section class="src"><div class="w">
+  <h2 data-t="qh">من وين تجي المعلومات؟</h2>
+  <div class="three">
+    <div><h3 data-t="q1">الاستدعاءات</h3><p data-t="q1b">نبحث برقم الهيكل في سجل وزارة التجارة الرسمي recalls.sa، ونعيد الفحص كل أسبوع للمشتركين.</p></div>
+    <div><h3 data-t="q2">انتهاء الاستمارات</h3><p data-t="q2b">تضيفون التاريخ مرة واحدة، ونذكّركم على الواتساب قبل الموعد. التاريخ لا يظهر من رقم الهيكل.</p></div>
+    <div><h3 data-t="q3">تكاليف الصيانة</h3><p data-t="q3b">تسجّلون كل فاتورة في لوحة شركتكم، ويطلع لكم مجموع كل سيارة وتقرير الشهر.</p></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2 data-t="how">كيف نبدأ</h2>
+  <div class="three">
+    <div><h3 data-t="s1">أرسلوا أرقام هياكل ٥ سيارات</h3><p data-t="s1b">مع اسم كل سيارة. الرقم مكتوب في الاستمارة، ولا نحتاج أي بيانات عن السائقين.</p></div>
+    <div><h3 data-t="s2">نفحصها مجاناً</h3><p data-t="s2b">نرسل لكم نتيجة كل سيارة خلال يومي عمل.</p></div>
+    <div><h3 data-t="s3">نتابع بقية السيارات</h3><p data-t="s3b">إذا اشتركتم، نفتح لكم لوحة خاصة بشركتكم وتضيفون بقية السيارات.</p></div>
+  </div>
+</div></section>
+
+<section class="offer"><div class="w">
+  <div>
+    <h2 data-t="ph">عرض الشركات الأولى</h2>
+    <div class="price" data-t="price">٩٠٠ ر.س</div>
+    <p class="lead" data-t="per" style="color:#D5EAF2">لمدة ٣ أشهر، حتى ٢٠ سيارة. الدفع مقدّماً بتحويل بنكي.</p>
+    <p data-t="extra" style="color:#D5EAF2">أكثر من ٢٠؟ ١٥ ر.س شهرياً لكل سيارة إضافية.</p>
+  </div>
+  <ul>
+    <li data-t="i0">لوحة خاصة بشركتكم، بالعربي والإنجليزي، على الجوال والكمبيوتر</li>
+    <li data-t="i1">فحص الاستدعاءات لكل سيارة</li>
+    <li data-t="i2">تذكير على الواتساب قبل انتهاء كل استمارة</li>
+    <li data-t="i3">تقرير شهري بتكاليف الصيانة</li>
+    <li data-t="i4">تواصل مباشر مع مؤسس قدرها</li>
+    <li data-t="i5">لا يشمل تتبع الموقع (GPS)</li>
+  </ul>
+</div></section>
+
+<section id="start"><div class="w ask">
+  <div>
+    <h2 data-t="fh">ابدأ بالفحص المجاني</h2>
+    <p class="lead" data-t="fb">أنا بندر بن خليف، مؤسس قدرها من الرياض. راسلني على الواتساب، أو اترك بياناتك وأتواصل معك.</p>
+    <a class="btn wa" target="_blank" rel="noopener" data-t="wa">راسلنا على الواتساب</a>
+    <p class="note" data-t="pv" style="margin-top:18px">نستخدم بيانات سياراتكم للفحص والمتابعة فقط. تُخزَّن بيانات المركبات في المملكة.</p>
+  </div>
+  <form id="f">
+    <input class="hp" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label><span data-t="l1">اسم الشركة</span><input id="company" name="businessName" required maxlength="200" autocomplete="organization"></label>
+    <label><span data-t="l2">اسمك</span><input id="person" name="contactName" required maxlength="200" autocomplete="name"></label>
+    <label><span data-t="l3">رقم الجوال</span><input id="phone" name="phone" type="tel" required maxlength="50" autocomplete="tel" dir="ltr"></label>
+    <label><span data-t="l4">كم سيارة عندكم؟</span><input id="count" name="count" type="number" min="1" max="10000" inputmode="numeric"></label>
+    <button class="btn" id="send" data-t="send">اطلب الفحص</button>
+    <p id="msg" role="status"></p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="w"><span data-t="ft">© 2026 قدرها</span><a href="/" data-t="home">الموقع الرئيسي</a><a href="/privacy.html" data-t="pr">سياسة الخصوصية</a></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
+const en={login:'Sign in',brand:'Qadrha for Business',h1:'Know where every company car stands.',lead:'Recalls, registration expiry and maintenance costs in one place. No tracking devices, nothing to install.',cta:'Get 5 cars checked free',see:'Try the example',dt:'Company cars',dn:'A simplified example of the company portal, with sample data. Tap any number or car.',rh:'What you get from the free check',rb:'A clear result for each car: whether it has a recall, what the fault is, and what to do. You only send each car\'s name and chassis number.',rt:'Results for 5 cars',rn:'Example with sample data',qh:'Where does the information come from?',q1:'Recalls',q1b:"We search each chassis number in the Ministry of Commerce's official register, recalls.sa, and check again every week for subscribers.",q2:'Registration expiry',q2b:"You add each date once and we remind you on WhatsApp before it. A chassis number doesn't show this date.",q3:'Maintenance costs',q3b:'Record each invoice in your company portal to see the total for each car and a monthly report.',how:'How we start',s1:'Send 5 chassis numbers',s1b:"Add the name of each car. The number is on the registration card. We don't need any driver details.",s2:'We check them free',s2b:"You get a result for each car within two working days.",s3:'We look after the rest',s3b:'If you subscribe, we open a private portal for your company and you add the other cars.',ph:'First companies offer',price:'SAR 900',per:'For 3 months, up to 20 cars. Paid up front by bank transfer.',extra:'More than 20? SAR 15 a month for each extra car.',i0:'A private portal for your company, in Arabic and English, on phone and computer',i1:'Recall check for every car',i2:'A WhatsApp reminder before each registration expires',i3:'Monthly maintenance cost report',i4:"Direct contact with Qadrha's founder",i5:'Location tracking (GPS) is not included',fh:'Start with the free check',fb:"I'm Bander Binkhlaif, founder of Qadrha in Riyadh. Message me on WhatsApp, or leave your details and I'll contact you.",wa:'Message us on WhatsApp',pv:"We use your cars' details only to check and monitor them. Vehicle data is stored in the Kingdom.",l1:'Company name',l2:'Your name',l3:'Mobile number',l4:'How many cars do you have?',send:'Request the check',ft:'© 2026 Qadrha',home:'Main website',pr:'Privacy policy'};
+const ar={};all('[data-t]').forEach(e=>ar[e.dataset.t]=e.textContent);
+// Sample fleet. d = days until registration expiry, so the example never goes out of date.
+const cars=[
+ {p:'أ ب ج 1024',q:'ABJ 1024',m:'فورد إيدج',n:'Ford Edge',y:2022,d:64,c:1850,r:['شاشة قد تتوقف فلا تظهر كاميرا الخلف','Screen may go black and hide the rear camera']},
+ {p:'د ر س 3318',q:'DRS 3318',m:'تويوتا هايلكس',n:'Toyota Hilux',y:2021,d:9,c:4200},
+ {p:'ح ط ك 7705',q:'HTK 7705',m:'هيونداي سانتافي',n:'Hyundai Santa Fe',y:2025,d:203,c:640,r:['خلل في تثبيت حزام الأمان الأمامي','Front seat belt may not be secured']},
+ {p:'ل م ن 5561',q:'LMN 5561',m:'تويوتا كامري',n:'Toyota Camry',y:2020,d:-6,c:2310},
+ {p:'ق هـ و 2247',q:'QHW 2247',m:'إيسوزو ديماكس',n:'Isuzu D-Max',y:2019,d:118,c:6890},
+ {p:'ر س ص 9013',q:'RSS 9013',m:'هيونداي أكسنت',n:'Hyundai Accent',y:2023,d:27,c:720}];
+let L='ar',filter='',open=-1;
+const T=(a,e)=>L=='ar'?a:e,num=n=>n.toLocaleString('en-US'),sar=n=>T(num(n)+' ر.س','SAR '+num(n));
+const date=d=>{const x=new Date();x.setDate(x.getDate()+d);return x.toLocaleDateString(T('ar-SA-u-ca-gregory-nu-latn','en-GB'),{day:'numeric',month:'short',year:'numeric'})};
+const days=d=>d<0?T(`منتهية منذ ${-d} أيام`,`Expired ${-d} days ago`):T(`باقي ${d} يوم`,`${d} days left`);
+const due=c=>c.d<=30,top=Math.max(...cars.map(c=>c.c));
+const who=(new URLSearchParams(location.search).get('c')||'').trim().slice(0,40);
+function draw(){
+  const t=[['',cars.length,T('كل السيارات','All cars'),''],['due',cars.filter(due).length,T('استمارات تحتاج متابعة','Registrations need action'),'a'],['rec',cars.filter(c=>c.r).length,T('استدعاءات مفتوحة','Open recalls'),'r'],['cost',sar(cars.reduce((s,c)=>s+c.c,0)),T('صيانة آخر ٣ أشهر','Maintenance, last 3 months'),'']];
+  $('#tiles').innerHTML=t.map(x=>`<button type="button" data-f="${x[0]}" aria-pressed="${filter==x[0]}"><strong class="${x[3]}">${x[1]}</strong><span>${x[2]}</span></button>`).join('');
+  $('#result').innerHTML=cars.slice(0,5).map(c=>`<div class="line"><span>${T(c.m,c.n)} ${c.y}<small>${T('آخر الهيكل ','Chassis ending ')}${c.p.slice(-4)}</small></span><span>${c.r?`<span class="bad">${T('عليها استدعاء','Recall found')}</span><small>${T(...c.r)}. ${T('احجزوا الإصلاح المجاني عند الوكيل.','Book the free repair with the dealer.')}</small>`:`<span class="good">${T('لا يوجد استدعاء مسجّل','No recall on record')}</span>`}</span></div>`).join('');
+  let list=cars.map((c,i)=>({...c,i}));
+  if(filter=='due')list=list.filter(due).sort((a,b)=>a.d-b.d);
+  if(filter=='rec')list=list.filter(c=>c.r);
+  if(filter=='cost')list.sort((a,b)=>b.c-a.c);
+  $('#cars').innerHTML=list.map(c=>{
+    const todo=[c.d<0&&T('جدّدوا الاستمارة الآن.','Renew the registration now.'),c.d>=0&&due(c)&&T('ابدأوا تجديد الاستمارة هذا الأسبوع.','Start renewing the registration this week.'),c.r&&T('احجزوا موعد إصلاح مجاني مع الوكيل.','Book the free repair with the dealer.'),c.c==top&&T('أعلى سيارة تكلفة. راجعوا فواتيرها.','Highest-cost car. Review its invoices.')].filter(Boolean).join(' ')||T('لا يوجد إجراء مطلوب.','Nothing to do.');
+    return `<button type="button" class="car" data-i="${c.i}" aria-expanded="${open==c.i}"><span>${T(c.m,c.n)} ${c.y}<small>${T(c.p,c.q)}</small></span><span class="${c.d<0?'r':due(c)?'a':''}">${days(c.d)}<small>${T('الاستمارة','Registration')} ${date(c.d)}</small></span><span class="${c.r?'r':''}">${c.r?T('استدعاء مفتوح','Open recall'):T('لا يوجد استدعاء','No recall')}${c.r?`<small>${T(...c.r)}</small>`:''}</span><span>${sar(c.c)}</span></button>${open==c.i?`<div class="more"><b>${T('المطلوب:','To do:')}</b> ${todo}</div>`:''}`}).join('');
+}
+function lang(l){
+  L=l;document.documentElement.lang=l;document.documentElement.dir=T('rtl','ltr');$('#lang').textContent=T('EN','ع');
+  document.title=T('قدرها للشركات','Qadrha for Business');
+  all('[data-t]').forEach(e=>e.textContent=(l=='ar'?ar:en)[e.dataset.t]);
+  $('#for').hidden=!who;$('#for').textContent=T('مرحباً ','Hello ')+who;
+  const m=T(`السلام عليكم، نبغى الفحص المجاني لـ٥ سيارات.${who?' الشركة: '+who:''}`,`Hello, we'd like the free check for 5 cars.${who?' Company: '+who:''}`);
+  all('.wa').forEach(a=>a.href='https://wa.me/966531454375?text='+encodeURIComponent(m));
+  draw();
+}
+$('#tiles').onclick=e=>{const b=e.target.closest('button');if(b){filter=b.dataset.f;open=-1;draw();$(`#tiles [data-f="${filter}"]`).focus()}};
+$('#cars').onclick=e=>{const b=e.target.closest('.car');if(b){const i=+b.dataset.i;open=open==i?-1:i;draw();$(`.car[data-i="${i}"]`).focus()}};
+$('#lang').onclick=()=>lang(L=='ar'?'en':'ar');
+if(who)$('#company').value=who;
+$('#f').onsubmit=async e=>{
+  e.preventDefault();const f=e.target,b=$('#send'),m=$('#msg'),ok=()=>{m.textContent=T('وصلنا طلبك. بنتواصل معك قريباً.','We got your request and will contact you soon.');f.reset()};
+  if(f.company_website.value)return ok();
+  b.disabled=true;m.textContent=T('جارٍ الإرسال…','Sending…');
+  try{
+    const r=await fetch('https://api.qadrha.com/api/leads/business',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({businessName:f.businessName.value,contactName:f.contactName.value,phone:f.phone.value,message:'Business page, free 5-car check. Cars: '+(f.count.value||'not given')})});
+    if(!r.ok)throw 0;ok();
+  }catch{m.textContent=T('ما وصل طلبك. راسلنا على الواتساب أو جرّب مرة ثانية.','Your request was not sent. Message us on WhatsApp or try again.')}
+  b.disabled=false;
+};
+lang(new URLSearchParams(location.search).get('l')=='en'?'en':'ar');
+}
+</script>
+</body>
+</html>
